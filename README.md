@@ -1,6 +1,6 @@
 # Balaji Kolli - Full Stack Developer Portfolio
 
-🚀 **Live Preview** (Once deployed, add your Vercel/Netlify link here!)
+🚀 **Live Preview**
 
 Welcome to the repository for my personal developer portfolio! This website is built to showcase my skills, experience, academic journey, and the projects I've built as a Full Stack Developer.
 
@@ -48,7 +48,7 @@ To run this portfolio on your own local machine:
    npm run dev
    ```
    
-*(The server will start at `http://localhost:5174/` or a similar port).*
+
 
 ---
 
