@@ -2,7 +2,6 @@ import { motion } from 'framer-motion';
 
 const Contact = () => {
   const socials = [
-    { name: "Instagram", href: "https://www.instagram.com/b_a___l_u?igsh=bHVvbDRpajMxaGQw" },
     { name: "LinkedIn", href: "https://www.linkedin.com/in/balaji-kolli-balu/" },
     { name: "GitHub", href: "https://github.com/KolliBalaji" },
     { name: "Email", href: "https://mail.google.com/mail/?view=cm&fs=1&to=kollibalaji5@gmail.com&su=Lets%20work%20together" }

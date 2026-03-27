@@ -28,8 +28,8 @@ function App() {
         <main className="relative z-10 flex flex-col">
           <Hero />
           <About />
-          <Projects />
           <Skills />
+          <Projects />
           <Experience />
           <Certifications />
           <Education />

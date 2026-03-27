@@ -74,6 +74,7 @@ const Hero = () => {
             href="/resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
+            download="Kolli_Balaji_Resume.pdf"
             className="inline-block bg-[#ef4444] text-white px-6 py-2 rounded-full text-base font-bold shadow-[0_0_30px_rgba(239,68,68,0.3)] hover:scale-105 transition-transform duration-300"
           >
             Full Stack Developer | UI/UX Designer

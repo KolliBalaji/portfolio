@@ -22,6 +22,7 @@ const ResumeCTA = () => {
             href="/resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
+            download="Kolli_Balaji_Resume.pdf"
             className="inline-flex items-center gap-2 px-6 py-2.5 bg-transparent border border-[#ef4444]/30 rounded-lg text-[#ef4444] text-sm font-medium hover:border-[#ef4444]/60 hover:bg-[#ef4444]/5 transition-all duration-300"
           >
             <FileText size={18} className="text-[#ef4444]" />

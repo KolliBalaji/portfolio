@@ -91,6 +91,7 @@ const Navbar = () => {
             href="/resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
+            download="Kolli_Balaji_Resume.pdf"
             className="relative px-3 py-1.5 text-sm font-bold text-accent hover:text-red-400 transition-colors duration-300"
           >
             Resume
