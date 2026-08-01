@@ -76,7 +76,7 @@ const Hero = () => {
             rel="noopener noreferrer"
             className="inline-block bg-[#ef4444] text-white px-6 py-2 rounded-full text-base font-bold shadow-[0_0_30px_rgba(239,68,68,0.3)] hover:scale-105 transition-transform duration-300"
           >
-            Full Stack Developer
+            Full Stack Developer | UI/UX Designer
           </a>
         </motion.div>
 
