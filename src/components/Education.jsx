@@ -13,14 +13,14 @@ const educationData = [
     degree: "Intermediate (Higher Secondary Education)",
     institution: "Sri Aditya Junior College, Andhra Pradesh",
     year: "April 2021 – March 2023",
-    grade: "Percentage: 95%",
+    grade: "CGPA: 9.5",
     details: "Completed intermediate education with a strong academic record, building a solid foundation in mathematics, science, and analytical thinking."
   },
   {
     degree: "Matriculation (Secondary Education)",
     institution: "Manasa Veni High School, Andhra Pradesh",
     year: "April 2020 – March 2021",
-    grade: "Percentage: 99%",
+    grade: "CGPA: 10.0",
     details: "Achieved excellent academic performance, developing discipline, problem-solving ability, and a strong interest in technology and learning."
   }
 ];

@@ -3,6 +3,13 @@ import { ExternalLink, Award } from 'lucide-react';
 
 const certifications = [
   {
+    title: "Oracle Data Platform 2025 Certified Foundation Associate",
+    issuer: "Oracle",
+    date: "April 2026",
+    description: "Certified in Oracle Data Platform fundamentals, cloud databases, data engineering, and autonomous database architectures.",
+    link: "https://drive.google.com/file/d/1JhtYxiGAUt0V3AQdQPDb9cWGkT8BQiIC/view"
+  },
+  {
     title: "ChatGPT-4 Prompt Engineering",
     issuer: "Infosys",
     date: "August 2025",

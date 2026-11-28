@@ -4,25 +4,26 @@ import { ExternalLink } from 'lucide-react';
 const experiences = [
   {
     role: "Developer Intern",
-    company: "Infosys Springboard 6.0 (Virtual Internship)",
-    duration: "Feb 2026 – Present",
+    company: "Infosys Springboard 6.0",
+    type: "Virtual Internship",
+    duration: "Feb 2026 – Mar 2026",
     location: "Remote",
+    github: "https://github.com/KolliBalaji/aadhaar-fraud-detection-ai",
+    certificate: "https://drive.google.com/file/d/1W6VOBAxRThlZLdejluqU0_-8z5G0Vgoz/view?usp=sharing",
     bullets: [
-      "Developed OCR-based data extraction pipeline using Tesseract",
-      "Implemented image preprocessing techniques using OpenCV",
-      "Built backend validation logic for fraud detection",
-      "Designed APIs for document processing and verification",
-      "Integrated frontend with backend services",
-      "Improved OCR data extraction accuracy by approximately 40%",
-      "Reduced manual verification effort and built a scalable fraud detection pipeline"
+      "Architected an AI-powered Aadhaar verification system using Computer Vision and OCR, enabling 4-class document classification and processing 50,000+ document validations, increasing verification throughput by 3×.",
+      "Orchestrated a multi-layer fraud detection pipeline integrating face detection, QR code parsing, logo verification, and OCR cross-validation, boosting fraud detection accuracy by ~40% and reducing false positives by ~25%.",
+      "Streamlined end-to-end verification workflows with real-time document capture/upload, validation history tracking, and automated CSV/PDF report generation, cutting manual review effort by ~60% and improving processing turnaround time."
     ],
-    tags: ["Python", "OpenCV", "Tesseract OCR", "Node.js", "Express.js", "MongoDB"]
+    tags: ["Python", "OpenCV", "PyTesseract", "Tesseract OCR", "Streamlit", "NumPy", "Pandas", "Pillow", "ReportLab"]
   },
   {
     role: "Summer Training – Design Thinking & UI/UX",
     company: "Lovely Professional University",
+    type: "Summer Internship / Training",
     duration: "July 2025 (4 Weeks)",
     location: "On-site",
+    certificate: "https://drive.google.com/file/d/1W6VOBAxRThlZLdejluqU0_-8z5G0Vgoz/view?usp=sharing",
     bullets: [
       "Conducted user research and identified user pain points",
       "Created user personas and user journey maps",
@@ -84,11 +85,42 @@ const Experience = () => {
                         {exp.role}
                       </h3>
                       <div className="flex items-center flex-wrap gap-2 text-sm text-zinc-400">
-                        <span className="text-accent font-medium flex items-center gap-1">
-                          {exp.company}
-                          <ExternalLink size={12} className="opacity-70" />
-                        </span>
-                        <span className="opacity-50">•</span>
+                        <span className="text-zinc-200 font-semibold">{exp.company}</span>
+                        {exp.type && (
+                          <>
+                            <span className="opacity-40">•</span>
+                            <span className="text-zinc-400">{exp.type}</span>
+                          </>
+                        )}
+                        {exp.github && (
+                          <>
+                            <span className="opacity-40">•</span>
+                            <a 
+                              href={exp.github} 
+                              target="_blank" 
+                              rel="noopener noreferrer" 
+                              className="text-accent hover:underline font-medium inline-flex items-center gap-1"
+                            >
+                              GitHub
+                              <ExternalLink size={12} className="opacity-80" />
+                            </a>
+                          </>
+                        )}
+                        {exp.certificate && (
+                          <>
+                            <span className="opacity-40">•</span>
+                            <a 
+                              href={exp.certificate} 
+                              target="_blank" 
+                              rel="noopener noreferrer" 
+                              className="text-accent hover:underline font-medium inline-flex items-center gap-1"
+                            >
+                              Certificate
+                              <ExternalLink size={12} className="opacity-80" />
+                            </a>
+                          </>
+                        )}
+                        <span className="opacity-40">•</span>
                         <span>{exp.location}</span>
                       </div>
                     </div>

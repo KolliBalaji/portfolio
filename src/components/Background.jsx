@@ -2,21 +2,20 @@ import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 
 const Background = () => {
-  const [stars, setStars] = useState([]);
-  const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
-
-  useEffect(() => {
+  const [stars] = useState(() => 
     // Generate static stars for a canvas-like look
-    const generatedStars = Array.from({ length: 100 }).map((_, i) => ({
+    Array.from({ length: 100 }).map((_, i) => ({
       id: i,
       x: Math.random() * 100,
       y: Math.random() * 100,
       size: Math.random() * 2 + 1,
       duration: Math.random() * 8 + 4,
       delay: Math.random() * 5
-    }));
-    setStars(generatedStars);
+    }))
+  );
+  const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
 
+  useEffect(() => {
     // Track mouse globally
     const handleMouseMove = (e) => {
       setMousePosition({ 

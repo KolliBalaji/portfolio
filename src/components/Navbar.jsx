@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
+import { Download } from 'lucide-react';
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -87,15 +88,25 @@ const Navbar = () => {
             </a>
           ))}
           <div className="w-[1px] h-4 bg-white/20 mx-2"></div>
-          <a
-            href="/resume.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            download="Kolli_Balaji_Resume.pdf"
-            className="relative px-3 py-1.5 text-sm font-bold text-accent hover:text-red-400 transition-colors duration-300"
-          >
-            Resume
-          </a>
+          <div className="flex items-center gap-1 bg-white/[0.05] border border-white/10 rounded-full px-2.5 py-1">
+            <a
+              href="/BalajiDeveloperCV.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-xs md:text-sm font-bold text-accent hover:text-red-400 transition-colors duration-300"
+            >
+              CV
+            </a>
+            <span className="w-[1px] h-3 bg-white/20 mx-1"></span>
+            <a
+              href="/BalajiDeveloperCV.pdf"
+              download="BalajiDeveloperCV.pdf"
+              title="Download CV"
+              className="text-zinc-400 hover:text-white transition-colors duration-300 flex items-center justify-center p-0.5"
+            >
+              <Download size={13} />
+            </a>
+          </div>
         </div>
       </div>
     </motion.nav>

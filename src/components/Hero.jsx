@@ -1,5 +1,6 @@
-import { useEffect, useState, useRef } from 'react';
+import { useRef } from 'react';
 import { motion } from 'framer-motion';
+import { FileText, Download } from 'lucide-react';
 
 
 const Hero = () => {
@@ -63,22 +64,37 @@ const Hero = () => {
           KOLLI BALAJI
         </motion.h1>
 
-        {/* Pill Subheading */}
+        {/* Pill Subheading & CV Actions */}
         <motion.div 
           variants={sublineVariants}
           initial="hidden"
           animate="visible"
-          className="mb-8 flex justify-center"
+          className="mb-8 flex flex-wrap items-center justify-center gap-3"
         >
-          <a 
-            href="/resume.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            download="Kolli_Balaji_Resume.pdf"
-            className="inline-block bg-[#ef4444] text-white px-6 py-2 rounded-full text-base font-bold shadow-[0_0_30px_rgba(239,68,68,0.3)] hover:scale-105 transition-transform duration-300"
-          >
+          <span className="inline-block bg-[#ef4444] text-white px-5 py-2 rounded-full text-sm md:text-base font-bold shadow-[0_0_30px_rgba(239,68,68,0.3)]">
             Full Stack Developer | UI/UX Designer
-          </a>
+          </span>
+          <div className="flex items-center gap-2 bg-[#141414]/90 border border-white/10 rounded-full px-3.5 py-1.5 backdrop-blur-md shadow-lg">
+            <a 
+              href="/BalajiDeveloperCV.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-xs md:text-sm font-bold text-white hover:text-accent transition-colors duration-300 flex items-center gap-1.5"
+            >
+              <FileText size={14} className="text-accent" />
+              View CV
+            </a>
+            <span className="w-[1px] h-3.5 bg-white/20"></span>
+            <a 
+              href="/BalajiDeveloperCV.pdf"
+              download="BalajiDeveloperCV.pdf"
+              title="Download CV"
+              className="text-xs md:text-sm font-semibold text-zinc-400 hover:text-white transition-colors duration-300 flex items-center gap-1"
+            >
+              <Download size={14} />
+              <span>Download</span>
+            </a>
+          </div>
         </motion.div>
 
         {/* Main description with the italic red emphasis */}
